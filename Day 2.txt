@@ -1,0 +1,431 @@
+1.PATTERN PROGRAMMING USING NESTED LOOP
+class MyJava {
+    public static void main(String[] args) {
+        int i,j;
+        for( i=1;i<=4;++i){
+            for(j=1;j<=4;++j){
+                System.out.print(i);
+            }
+            System.out.println();
+        }
+    }
+}
+
+2.
+class MyJava {
+    public static void main(String[] args) {
+        int i,j,n=1;
+        for( i=1;i<=4;++i){
+            for(j=1;j<=4;++j){
+                System.out.print(n+"\t");
+                n++;
+            }
+            System.out.println();
+        }
+    }
+}
+
+3.ALPHABET PATTERN
+class MyJava {
+    public static void main(String[] args) {
+        int i,j,n=65;
+        for( i=1;i<=4;++i){
+            for(j=1;j<=4;++j){
+                System.out.print((char)n+"/t");
+                n++;
+            }
+            System.out.println();
+        }
+    }
+}
+
+4.NUMBER PATTERN
+class MyJava {                                             //i1 1
+                                                           //12 2 2
+                                                           //i3 3 3 3
+                                                          //i4 4 4 4 4
+    public static void main(String[] args) {
+        int i,j;
+        for( i=1;i<=4;++i){
+            for(j=1;j<=i;++j){
+                System.out.print(i);
+            }
+            System.out.println();
+        }
+    }
+}
+
+5.STAR PATTERN
+class MyJava {
+  public static void main(String[] args) {
+         int i,j;
+         for( i=1;i<=4;++i){
+             for(j=1;j<=i;++j){
+                 System.out.print("*");
+             }
+             System.out.println();
+         }
+     }
+ }
+
+6.DECRESING ORDER STAR
+ class MyJava {
+  public static void main(String[] args) {
+         int i,j;
+         for( i=5;i>=1;--i){
+             for(j=1;j<=i;++j){
+                 System.out.print("*");
+             }
+             System.out.println();
+         }
+     }
+ }
+
+
+7.SPACE PATTERN PROGRAM
+ class MyJava {
+  public static void main(String[] args) {
+         int i,j,k,sp=1;
+         for( i=1;i<=4;++i){
+             for(k=1;k<=sp;++k){
+                 System.out.print(" ");   //for space
+             }
+             for(j=1;j<=i;++j){
+                 System.out.print("*");  //for column
+             }
+             System.out.println();
+             sp++;
+         }
+     }
+ }
+
+8.FUNCTION PROGRAM ADDITION OF TWO NUMBERS FUCTION WITHOUT PARAMETER AND NO RETURN VALUES
+import java.util.Scanner;
+class MyJava {
+    public void add(){
+    Scanner sc=new Scanner(System.in);
+    System.out.println("Enter 2 values :");
+    int a=sc.nextInt();
+    int b=sc.nextInt();
+    int res=a+b;
+    System.out.println("Res="+res);
+}
+ public static void main(String[] args) {
+    MyJava m=new MyJava();
+    m.add();
+}
+}
+
+9.FUNCTION PROGRAM ADDITION OF TWO NUMBERS FUCTION WITH PARAMETER AND NO RETURN VALUES
+import java.util.Scanner;
+class MyJava {
+    public void add(int x,int y){
+        int res=x+y;
+         System.out.println("Res="+res);
+     }
+     public static void main(String[] args) {
+    MyJava m=new MyJava();
+    Scanner sc=new Scanner(System.in);
+    System.out.println("Enter 2 values :");
+    int a=sc.nextInt();
+    int b=sc.nextInt();
+    m.add(a,b);              //calling section
+}
+}
+
+10.FUNCTION PROGRAM ADDITION OF TWO NUMBERS FUCTION WITH PARAMETERS AND  RETURN PARAMERTERS
+import java.util.Scanner;
+class MyJava {
+    public int add(int a,int b){
+        int res=a+b;
+         return res;
+     }
+     public static void main(String[] args) {
+    MyJava m=new MyJava();
+    Scanner sc=new Scanner(System.in);
+    System.out.println("Enter 2 values :");
+    int a=sc.nextInt();
+    int b=sc.nextInt();
+    int res=m.add(a,b);
+    System.out.println("Res= "+ res);
+
+}
+}
+
+11.RECURSION: FUNCTION CALL ITSELF AGAIN AND AGAIN TILL THE CONDITION SATISFIED
+class Factorial{
+    public int findFact(int n){
+      int fact=1;
+      if (n==0 || n==1){
+        return 1;
+      } else{
+        return n*findFact(n-1);
+      }
+}
+class MyJava{
+    public static void main (String[] args){
+        Factorial f=new Factorial();
+        int n=5;
+        int fact=f.findFact(n);
+        System.out.println(fact);
+    }
+}
+}
+
+12.EXCEPTION HANDLING
+class MyJava{
+    public static void main (String[] args){
+      int a=5,b=0;
+      try{
+        System.out.println(a/b);
+      }
+      catch(Exception e){
+        System.out.println("you cant divide by zero");
+      }
+    }
+  }
+
+  ARRAY
+1. SUM OF ARRAY ELEMENTS
+import java.util.Scanner;
+class MyJava{
+    public static void main (String[] args){
+      int arr[]=new int[20];
+      int sum=0;
+      Scanner sc=new Scanner(System.in);
+      System.out.println("enter array size:");
+      int n=sc.nextInt();
+      System.out.println("enter array elements:");
+      for(int i=0;i<n;i++){
+      arr[i]=sc.nextInt();
+      }
+       for(int i=0;i<n;i++){
+        sum=sum+arr[i];
+      }
+        System.out.println("sum arrays elements:"+sum);
+      }
+    }
+
+2.REVERSE THE ARRAY
+import java.util.Scanner;
+import java.util.Arrays;
+class MyJava{
+    public static void main (String[] args){
+      int arr[]={1,2,3,4,5,6,7,8,9};
+      int i,j,temp;
+      for( i=0,j=arr.length-1;i<j;i++,j--){
+      temp=arr[i];
+      arr[i]=arr[j];
+      arr[j]=temp;
+    }
+        System.out.println(Arrays.toString(arr));
+      }
+    }
+
+    3.FIND MAX IN ARRAY
+    import java.util.Scanner;
+import java.util.Arrays;
+class MyJava{
+    public static void main (String[] args){
+      int arr[]={1,2,3,4,5,6,7,8,9};
+      int max=arr[0];
+      for(int i=1;i<arr.length;i++){
+        if(max<arr[i]){
+          max=arr[i];
+        }
+      }
+        System.out.println(max);
+      }
+    }
+
+3.FIND MINIMUM IN ARRAY
+ import java.util.Scanner;
+import java.util.Arrays;
+class MyJava{
+    public static void main (String[] args){
+      int arr[]={1,2,3,4,5,6,7,8,9,10,11};
+      int min=arr[0];
+      for(int i=1;i<arr.length;i++){
+        if(min>arr[i]){
+          min=arr[i];
+        }
+      }
+        System.out.println(min);
+      }
+    }
+
+
+    5 2D ARRAY   CHECK  N SOLVE
+    import java.util.Scanner;
+   class MyJava{
+    public static void main (String[] args){
+      Scanner sc=new Scanner(System.in);
+      int arr[][]=new int[3][3];
+      int i,j;
+      System.out.println("enter 2D Arrays elements");
+      for(i=0;i<3;i++){
+        for(j=0;j<3;j++){
+          arr[i][j]=sc.nextInt();
+        }
+      }
+       System.out.println("2D Arrays elements");
+      for(i=0;i<3;i++){
+        for(j=0;j<3;j++){
+       System.out.print(arr[i][j]+""); 
+      }
+  System.out.println();
+}
+}
+}
+
+6 INSERT ELEMENT INTO ARRAY
+
+ import java.util.Scanner;
+    class MyJava{
+     public static void main (String[] args){
+       Scanner sc=new Scanner(System.in);
+         System.out.println("enter Arrays size: ");
+         int n=sc.nextInt();
+       int arr[]=new int[n+1];
+           System.out.println("enter array elements:");
+       for(int i=0;i<n;i++){
+           arr[i]=sc.nextInt();
+       }
+      System.out.println("enter key elements:");
+       int key=sc.nextInt();
+       System.out.println("enter location elements");
+          int loc=sc.nextInt();
+           for(int i=n;i>=loc;--i){
+           arr[i-1]=arr[i-1];
+       }
+       arr[loc]=key;
+        System.out.println(); 
+        for(int i=0;i<=n;i++){
+          System.out.println(arr[i]+"");
+        }
+       }
+ }
+ 
+
+7.Shelf Stocker's Mid-Row Insert    //HELP4CODE PROBLEM
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n + 1];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        int loc = sc.nextInt();
+        int key = sc.nextInt();
+        for (int i = n; i > loc; i--) {
+            arr[i] = arr[i - 1];
+        }
+        arr[loc] = key;
+        for (int i = 0; i <= n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+8.DELETE ELEMENT FROM ARRAY         //HELP4CODE PROBLEM
+import java.util.Scanner;
+class MyJava {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        int loc = sc.nextInt();
+        for (int i = loc+1; i <n; ++ i) {
+         arr[i - 1]=arr[i];
+        }
+        --n;
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+HOMEWORK//
+1.SUM OF EVEN AND ODD NUMBERS
+import java.util.Scanner;
+class MyJava {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n, num;
+        int evenSum = 0, oddSum = 0;
+        System.out.println("Enter how many numbers:");
+        n = sc.nextInt();
+        System.out.println("Enter " + n + " numbers:");
+        for (int i = 1; i <= n; i++) {
+            num = sc.nextInt();
+            if (num % 2 == 0) {
+                evenSum = evenSum + num;
+            } else {
+                oddSum = oddSum + num;
+            }
+        }
+        System.out.println("Sum of Even Numbers = " + evenSum);
+        System.out.println("Sum of Odd Numbers = " + oddSum);
+    }
+}
+
+2.PROGRAM TO REARRANGE ELEMENTS OF GIVEN ARRAY AS POSITIVE ELEMENT FOLLOWED
+import java.util.Scanner;
+class MyJava {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n;
+        System.out.println("Enter size of array:");
+        n = sc.nextInt();
+        int arr[] = new int[n];
+        System.out.println("Enter array elements:");
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        System.out.println("Rearranged array:");
+        for (int i = 0; i < n; i++) {
+            if (arr[i] >= 0) {
+                System.out.print(arr[i] + " ");
+            }
+        }
+        for (int i = 0; i < n; i++) {
+            if (arr[i] < 0) {
+                System.out.print(arr[i] + " ");
+            }
+        }
+    }
+}
+
+3.PROGRAM TO FIND FIRST AND SECOND LARGEST NUMBER IN ARRAY 
+import java.util.Scanner;
+class MyJava {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n;
+        System.out.println("Enter size of array:");
+        n = sc.nextInt();
+        int arr[] = new int[n];
+        System.out.println("Enter array elements:");
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        int max = arr[0];
+        int secmax = Integer.MIN_VALUE;
+        for (int i = 1; i < n; i++) {
+            if (arr[i] > max) {
+                secmax = max;
+                max = arr[i];
+            }
+            else if (arr[i] > secmax && arr[i] != max) {
+                secmax = arr[i];
+            }
+        }
+        System.out.println("First Largest Number = " + max);
+        System.out.println("Second Largest Number = " + secmax);
+    }
+}
